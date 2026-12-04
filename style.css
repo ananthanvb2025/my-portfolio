@@ -679,3 +679,20 @@ img {
 body {
   overflow-wrap: break-word;
 }
+.social-link {
+  display: inline-block;
+  margin: 8px 8px 8px 0;
+  padding: 10px 18px;
+  color: #c6a66b;
+  border: 1px solid #a51f25;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  color: #ffffff;
+  background-color: #a51f25;
+  box-shadow: 0 0 12px rgba(165, 31, 37, 0.45);
+}
